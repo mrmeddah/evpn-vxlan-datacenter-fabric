@@ -1,0 +1,8 @@
+*.qcow2
+*.log
+*.pcap
+*.swp
+*.swo
+*~
+.DS_Store
+__pycache__/
